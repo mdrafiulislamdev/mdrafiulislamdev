@@ -1,11 +1,10 @@
+<p align="center"><img src="banner.svg" alt="MD. Rafiul Islam — Frontend Developer" width="100%"/></p>
 <!--![banner]([https://github.com/rafiprogrammer/rafiprogrammer/blob/main/git%20hub%20banner.png](https://media.tenor.com/eg6iBeYyj30AAAAi/middle-finger-joypixels.gif))-->
-<h1 align="center">Hi 👋, I'm Rafi Ahmed</h1>
+<h1 align="center">Hi 👋, I'm MD. Rafiul Islam</h1>
 <h3 align="center">A passionate frontend developer from Bangladesh</h3>
-<img align="right" alt ="Coding" width="400" src="git hub banner.png">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rafiprogrammer&label=Profile%20views&color=0e75b6&style=flat" alt="rafiprogrammer" /> </p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
 - 🔭 I’m currently working on [TechVerseMpi](https://techversempi.netlify.app/)
 
