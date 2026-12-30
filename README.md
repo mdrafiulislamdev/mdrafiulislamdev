@@ -1,32 +1,42 @@
 <p align="center"><img src="banner.svg" alt="MD. Rafiul Islam — Frontend Developer" width="100%"/></p>
-<!--![banner]([https://github.com/rafiprogrammer/rafiprogrammer/blob/main/git%20hub%20banner.png](https://media.tenor.com/eg6iBeYyj30AAAAi/middle-finger-joypixels.gif))-->
+
 <h1 align="center">Hi 👋, I'm MD. Rafiul Islam</h1>
-<h3 align="center">A passionate frontend developer from Bangladesh</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rafiprogrammer&label=Profile%20views&color=0e75b6&style=flat" alt="rafiprogrammer" /> </p>
+<h3 align="center">Frontend Developer · Aspiring Full-Stack Software Engineer from Bangladesh 🇧🇩</h3>
 
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=rafiprogrammer&label=Profile%20views&color=0e75b6&style=flat" alt="rafiprogrammer" /> </p>
 
-- 🔭 I’m currently working on [TechVerseMpi](https://techversempi.netlify.app/)
+## 🚀 About Me
 
-- 🌱 I’m currently learning **Javascript**
-
-- 👨‍💻 All of my projects are available at [https://rafiprogrammer.github.io/Rafi-Ahmed/](https://rafiprogrammer.github.io/Rafi-Ahmed/)
-
+- 🎓 CST student (6th semester) at Mymensingh Government Polytechnic Institute
+- 🌱 Currently learning full-stack development in Programming Hero's FDE-Minded Full Stack Engineering Batch 01
+- 💼 Portfolio: https://mdrafiulislamdev.netlify.app/
 - 💬 Ask me about **Frontend Development**
+- 📫 Reach me at: **rafi70226@gmail.com**
 
-- 📫 How to reach me **rafi70226@gmail.com**
+## 🛠️ Featured Projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+| Project | What it is | Link |
+| --- | --- | --- |
+| Portfolio | My personal portfolio website | https://mdrafiulislamdev.netlify.app/ |
+
+## 🧰 Languages and Tools
+
+<p align="center"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+
+## 🤝 Connect with Me
+
+<p align="center">
 <a href="https://fb.com/https://www.facebook.com/share/1djmtq5io2/?mibextid=qi2omg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/share/1djmtq5io2/?mibextid=qi2omg" height="30" width="40" /></a>
 <a href="https://www.youtube.com/c/https://www.youtube.com/channel/ucbqzke5x_xppwuyp-1ctedq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/channel/ucbqzke5x_xppwuyp-1ctedq" height="30" width="40" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+## 📊 GitHub Stats
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rafiprogrammer&show_icons=true&locale=en&layout=compact" alt="rafiprogrammer" /></p>
+<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=rafiprogrammer&show_icons=true&locale=en&layout=compact" alt="rafiprogrammer" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rafiprogrammer&show_icons=true&locale=en" alt="rafiprogrammer" /></p>
+<p align="center">&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rafiprogrammer&show_icons=true&locale=en" alt="rafiprogrammer" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rafiprogrammer&" alt="rafiprogrammer" /></p>
+<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rafiprogrammer&" alt="rafiprogrammer" /></p>
+
+<p align="center"><i>Building web apps, one commit at a time.</i></p>
